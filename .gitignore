@@ -1,0 +1,114 @@
+# ═══════════════════════════════════════════════════════════════════
+# MAJIGUARD — ROOT .GITIGNORE (covers the entire monorepo)
+# ═══════════════════════════════════════════════════════════════════
+
+# ── NODE / NEXT.JS (all 5 apps + packages) ──────────────────────────
+node_modules/
+.next/
+out/
+dist/
+build/
+.turbo/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+.vercel/
+
+# ── PYTHON (mg-backend + ml-models) ─────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ── VIRTUAL ENVIRONMENTS (standard venv) ────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── SECRETS — NEVER COMMIT (examples ARE committed) ─────────────────
+**/.env
+**/.env.local
+**/.env.*.local
+!**/.env.example
+
+# ── ML DATA (keep only the .gitkeep placeholders) ───────────────────
+ml-models/notebooks/data/raw/*
+!ml-models/notebooks/data/raw/.gitkeep
+ml-models/notebooks/data/interim/*
+!ml-models/notebooks/data/interim/.gitkeep
+ml-models/notebooks/data/processed/*
+!ml-models/notebooks/data/processed/.gitkeep
+ml-models/notebooks/data/shadow_bank/*
+!ml-models/notebooks/data/shadow_bank/.gitkeep
+
+# ── ML ARTIFACTS (weights & ONNX live in MLflow, not git) ───────────
+ml-models/notebooks/models/*
+!ml-models/notebooks/models/.gitkeep
+!ml-models/notebooks/models/README.md
+
+ml-models/onnx/*
+!ml-models/onnx/.gitkeep
+!ml-models/onnx/README.md
+
+# Serialized model weights — anywhere in the repo
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.h5
+*.pkl
+*.pickle
+mlruns/
+wandb/
+
+# Large data / raster / archive files
+*.parquet
+*.feather
+*.hdf5
+*.nc
+*.tif
+*.tiff
+*.zip
+*.tar.gz
+*.7z
+
+# ── RUST (mg-backend/rust) ──────────────────────────────────────────
+target/
+# NOTE: Cargo.lock IS committed (reproducible Rust builds)
+
+# ── DATABASES & CACHES ──────────────────────────────────────────────
+*.db
+*.sqlite3
+dump.rdb
+.cache/
+
+# ── LOGS ────────────────────────────────────────────────────────────
+*.log
+logs/
+nohup.out
+npm-debug.log*
+pnpm-debug.log*
+
+# ── OS & EDITOR JUNK ────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# ── KEYS & CERTIFICATES — NEVER COMMIT ──────────────────────────────
+*.pem
+*.key
+*.p12
+*.pfx

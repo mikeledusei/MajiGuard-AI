@@ -1,0 +1,107 @@
+MAJIGUARD PROPRIETARY LICENSE
+Version 1.0 · Effective Date: 18 August 2026
+
+Copyright © 2026 Edusei Mikel Lisamba ("Licensor"). All rights reserved.
+
+This document (the "License") governs access to and use of the MajiGuard
+software platform, including its source code, object code, machine-learning
+models, model weights, datasets, data standards, documentation, design
+assets, and brand materials (collectively, the "Software").
+
+By accessing, downloading, viewing, or using the Software, you agree to be
+bound by this License. If you do not agree, do not use the Software.
+
+────────────────────────────────────────────────────────────────────────────
+
+1. OWNERSHIP
+
+The Software is the exclusive proprietary property of the Licensor and is
+protected by the copyright laws of the Republic of Kenya and international
+intellectual-property treaties, including the Berne Convention and the TRIPS
+Agreement. Nothing in this License transfers any ownership right, title, or
+interest in the Software to you.
+
+2. NO LICENSE GRANTED
+
+Except as expressly authorized in a separate written agreement signed by the
+Licensor (a "Licensed Agreement"), no license or right is granted to you, and
+you shall NOT:
+
+  (a) copy, reproduce, or duplicate the Software, in whole or in part;
+  (b) modify, adapt, translate, or create derivative works of the Software;
+  (c) distribute, sell, resell, lease, sublicense, or otherwise transfer the
+      Software to any third party;
+  (d) use the Software for any commercial purpose;
+  (e) reverse engineer, decompile, or disassemble the Software, including its
+      machine-learning models and model weights;
+  (f) extract, reuse, redistribute, or retrain upon the Software's data,
+      model weights, schemas, or outputs;
+  (g) use the MajiGuard name, logo, or brand materials without prior written
+      consent of the Licensor.
+
+Unauthorized copying, distribution, or commercial use is strictly prohibited.
+
+3. LIMITED EVALUATION USE
+
+The Licensor may, at its sole discretion, permit limited non-commercial
+evaluation of the Software (for example, academic review or government pilot
+assessment). Such evaluation does not constitute a license and remains
+subject to this License and any additional terms the Licensor imposes.
+
+4. THIRD-PARTY COMPONENTS
+
+The Software incorporates third-party open-source components (including,
+without limitation, FastAPI, Next.js, React, PyTorch, and MapLibre). Those
+components remain governed solely by their respective open-source licenses.
+This License applies only to the Licensor's proprietary code, models, data,
+and materials. Nothing in this License limits any rights you may hold under
+an applicable open-source license with respect to such third-party
+components.
+
+5. CONFIDENTIALITY
+
+The Software contains trade secrets and confidential information. You shall
+not disclose the Software, its internal architecture, or its non-public
+outputs to any third party without the prior written consent of the
+Licensor.
+
+6. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS," WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. THE LICENSOR DOES NOT
+WARRANT THAT PREDICTIONS, FORECASTS, OR OTHER OUTPUTS WILL BE ACCURATE,
+COMPLETE, OR ERROR-FREE.
+
+7. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE LICENSOR SHALL NOT BE LIABLE FOR
+ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR EXEMPLARY DAMAGES, OR
+FOR ANY LOSS OF PROFITS, REVENUE, DATA, OR GOODWILL, ARISING OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OF ITS OUTPUTS, EVEN IF ADVISED OF
+THE POSSIBILITY OF SUCH DAMAGES.
+
+8. TERMINATION
+
+Any breach of this License results in the immediate and automatic
+termination of your rights hereunder. Sections 1, 2, 5, 6, 7, and 9 shall
+survive termination.
+
+9. GOVERNING LAW AND DISPUTES
+
+This License is governed by the laws of the Republic of Kenya. Any dispute
+arising out of or in connection with this License shall be subject to the
+exclusive jurisdiction of the courts of Kenya.
+
+10. LICENSING INQUIRIES
+
+For commercial licensing, government deployment, or partnership agreements,
+contact:
+
+  Edusei Mikel Lisamba
+  Data Scientist | ML/AI Engineer | Web Developer
+  Open University of Kenya (OUK) — Nakuru County Node
+  lisambaedusei@gmail.com
+
+────────────────────────────────────────────────────────────────────────────
+END OF LICENSE
